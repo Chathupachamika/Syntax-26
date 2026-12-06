@@ -1,0 +1,12 @@
+# Required to run notebooks in VS Code
+ipykernel
+
+# Install these individually from the activated environment.
+# Or install the four workshop packages together:
+# python -m pip install ipykernel numpy pandas matplotlib
+# pandas        | Notebooks 2, 8 and 9: python -m pip install pandas
+# numpy         | Notebooks 7 and 9: python -m pip install numpy
+# matplotlib    | Notebook 8: python -m pip install matplotlib
+# seaborn       | Later data analysis workshop: python -m pip install seaborn
+# scikit-learn  | Later model fitting workshop: python -m pip install scikit-learn
+# jupyterlab    | Optional browser interface: python -m pip install jupyterlab
